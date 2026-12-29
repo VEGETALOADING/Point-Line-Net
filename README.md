@@ -6,3 +6,7 @@ or from the corresponding author upon reasonable request.
 Due to the large size of the dataset, it is temporarily stored on Baidu.com at the following address: 
 Link：https://pan.baidu.com/s/1JJfPHwJUvRXLtJEkRpdZFA?pwd=6852 
 Extraction Code：6852.
+
+2026.12.29 UPDATE:
+- Uploaded predict.py, train_multi_GPU.py, and validation.py.
+- Aligned code comments and implementation with the manuscript revision.
